@@ -484,7 +484,7 @@
                 <a:latin typeface="Arial" panose="020B0604020202020204" pitchFamily="34" charset="0"/>
                 <a:cs typeface="Arial" panose="020B0604020202020204" pitchFamily="34" charset="0"/>
               </a:rPr>
-              <a:t><%= trend_number || "\u00A0" %></a:t>
+              <a:t><%= trend_number ? trend_number.to_s.strip.encode(:xml => :text) : "\u00A0" %></a:t>
             </a:r>
           </a:p>
         </p:txBody>
